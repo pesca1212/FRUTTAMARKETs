@@ -1,0 +1,9 @@
+body { font-family: Arial; padding: 20px; background: #f6f6f6; }
+header { display:flex; justify-content:space-between; align-items:center; }
+.products { display:grid; grid-template-columns: repeat(auto-fill, 150px); gap:20px; }
+.product { background:white; padding:10px; border-radius:10px; text-align:center; cursor:pointer; }
+.product img { width:100%; border-radius:10px; }
+.cart-btn { background:yellow; padding:5px 10px; border-radius:5px; }
+.product-page img { width:200px; border-radius:10px; }
+.hidden { display:none; }
+input { display:block; margin:5px 0; padding:5px; width:200px; }

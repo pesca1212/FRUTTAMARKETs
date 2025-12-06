@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Carrello</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="index.html">⬅ Continua lo shopping</a>
+
+<h1>🛒 Il tuo carrello</h1>
+<ul id="cart-items"></ul>
+<p id="total"></p>
+
+<button id="pay">Paga ora 💳</button>
+
+<div id="payment-box" class="hidden">
+    <h3>Inserisci i dati della carta</h3>
+    <input placeholder="Numero carta">
+    <input placeholder="Nome intestatario">
+    <input placeholder="Scadenza MM/AA">
+    <input placeholder="CVV">
+    <button onclick="fakePay()">Conferma</button>
+    <p id="payment-result"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

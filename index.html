@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FruttaMarket</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🍌 FruttaMarket</h1>
+  <a class="cart-btn" href="cart.html">🛒 Carrello <span id="cart-count"></span></a>
+</header>
+
+<h2>Frutti freschi e parlanti</h2>
+
+<div class="products">
+
+  <div class="product">
+      <img src="images/banana.jpg">
+      <h3>Banana Giulia</h3>
+      <p>€2.99</p>
+      <button onclick="addToCart('Banana Giulia', 2.99, 'Non sono curva, sono moderna.', 'banana.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/pomodoro.jpg">
+      <h3>Pomodoro Piero</h3>
+      <p>€1.49</p>
+      <button onclick="addToCart('Pomodoro Piero', 1.49, 'Non sono rosso… sono timido.', 'pomodoro.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/broccolo.jpg">
+      <h3>Broccolo Sergio</h3>
+      <p>€3.20</p>
+      <button onclick="addToCart('Broccolo Sergio', 3.20, 'Mangiatemi con stile.', 'broccolo.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/pesca.jpg">
+      <h3>Pesca Michael</h3>
+      <p>€2.50</p>
+      <button onclick="addToCart('Pesca Michael', 2.50, 'Dolce e morbida.', 'pesca.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/pera.jpg">
+      <h3>Pera Gianni</h3>
+      <p>€1.99</p>
+      <button onclick="addToCart('Pera Gianni', 1.99, 'Succosa e logorroica.', 'pera.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/mandarino.jpg">
+      <h3>Mandarino Digro</h3>
+      <p>€2.20</p>
+      <button onclick="addToCart('Mandarino Digro', 2.20, 'Piccolo e arrabbiatissimo.', 'mandarino.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+  <div class="product">
+      <img src="images/fragola.jpg">
+      <h3>Fragola Bea</h3>
+      <p>€3.80</p>
+      <button onclick="addToCart('Fragola Bea', 3.80, 'Piccola ma potente.', 'fragola.jpg')">Aggiungi al Carrello</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
